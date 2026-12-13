@@ -2,7 +2,7 @@
 
 HCCDA-AI Final Lab 2
 
-- **Name:** Muhammad Taha
+- **Name:** Afiya Aftab
 - **Roll number:** 1234
 - **Class:** HCCDA-AI 
 
